@@ -3,7 +3,7 @@ import type { NewsItem } from '../types/content';
 export const newsItems: NewsItem[] = [
   {
     date: '2026 Oct.',
-    text: 'On October 25, I presented my research at the 2026 Autumn Meeting of the Meteorological Society of Japan in Kyoto.',
+    text: 'I gave a research presentation at the 2026 Autumn Meeting of the Meteorological Society of Japan in Kyoto on October 25.',
   },
   {
     date: '2026 May',
