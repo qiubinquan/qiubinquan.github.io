@@ -11,7 +11,7 @@ export const site: SiteIdentity = {
 };
 
 export const externalLinks: ExternalLinks = {
-  email: 'mailto:qiubinquan2014@outlook.com',
+  email: 'mailto:d254047@hiroshima-u.ac.jp',
   github: 'https://github.com/qiubinquan',
   googleScholar: '',
   linkedin: '',
