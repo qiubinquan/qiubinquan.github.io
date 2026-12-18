@@ -16,6 +16,6 @@ export const externalLinks: ExternalLinks = {
   googleScholar: '',
   linkedin: '',
   orcid: 'https://orcid.org/0009-0000-3810-4962',
-  cssLab: 'https://csslab.jp/en/',
+  cssLab: 'https://css.hiroshima-u.ac.jp/en/',
   cv: '',
 };
